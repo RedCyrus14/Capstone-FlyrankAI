@@ -18,10 +18,11 @@ This repository contains my capstone project for the FLyrank AI Internship progr
 - Maintain clean project documentation
 - Learn professional Git workflows
 
-## Project Status
+## Getting Started
 
-🚧 Initial project setup in progress.
+- Clone the repository
+- Install dependencies:
+- Run the project:
 
 ## Author
-
-Your Name
+Vaibhav Baswala
